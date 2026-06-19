@@ -16,8 +16,8 @@
     "klaw": "^4.1.0",
     "papaparse": "^5.4.1",
     "sqlite": "^5.1.1",
-    "sqlite3": "^5.1.6",
-    "uuid": "^9.0.1",
+    "sqlite3": "^6.0.1",
+    "uuid": "^14.0.0",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.0/xlsx-0.20.0.tgz"
   }
 }
